@@ -1,0 +1,10 @@
+{
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.vscode": true
+  },
+  "search.exclude": {
+    "**/__pycache__": true,
+    "**/.vscode": true
+  }
+}

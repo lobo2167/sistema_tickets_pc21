@@ -1,0 +1,35 @@
+/* Definición de colores estándar */
+
+:root {
+
+    /* LIGHT COLORS */
+    --light-primary-bg: #ffa700;
+    --light-secondary-bg: # 3B82F6;
+    --light-primary-hover: #f7c25f;
+    --light-secondary-hover: #00b1f4;
+    --light-bg: #E5F4FF;
+    --light-text: #1A202C;
+
+
+    /* SKELETON */
+    --light-skeleton-primary: #eee;
+    --light-skeleton-secondary: #ddd;
+
+    /* DARK COLORS */
+    --dark-primary-bg: #15171c;
+    --dark-secondary-bg: #333;
+    --dark-secondary-bg-transparent: #333333a0;
+    --dark-text: #FFFFFF;
+    --dark-accent: #00b1f4;
+
+    /* SKELETON */
+    --dark-skeleton-primary: #383a3f;
+    --dark-skeleton-secondary: #616263;
+
+    /* STANDARD COLORS */
+    --menu-active: #ff5100;
+    --menu-hover: #ffa60080;
+    --text-secondary: #858b89;
+    --error: #dc3545;
+
+}

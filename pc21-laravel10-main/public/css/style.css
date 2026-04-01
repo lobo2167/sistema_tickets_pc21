@@ -1,0 +1,234 @@
+/* Personalización del CONTENIDO DE VISTAS */
+
+.services h1 {
+    font-family: var(--font-family-playwrite);
+}
+
+body.dark .layout-container-section-content {
+    padding: 1rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--dark-secondary-bg);
+}
+
+body.light .layout-container-section-content {
+    padding: 1rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--light-bg);
+}
+
+.page-header {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-title h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.widget-container-section-content {
+    padding: 20px;
+    /* background-color: #fff; */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.toolbar-section-content {
+    /* background: red; */
+    margin-bottom: 20px;
+    display: flex;
+    /* Activa Flexbox */
+    align-items: center;
+    /* Alinea verticalmente los elementos */
+    gap: 10px;
+    /* Espacio entre los elementos */
+}
+
+/* Estilos base del botón */
+.btn-section-content {
+    padding: 10px 20px;
+    /* Ajusta el padding según sea necesario */
+    background-color: #007bff;
+    /* Color de fondo azul (puedes cambiarlo) */
+    color: #fff;
+    /* Color del texto */
+    border: none;
+    /* Sin borde */
+    border-radius: 5px;
+    /* Bordes redondeados */
+    cursor: pointer;
+    /* Cambia el cursor al pasar el mouse */
+    font-size: 16px;
+    /* Tamaño de la fuente */
+    transition: background-color 0.3s ease;
+    /* Transición suave para el hover */
+}
+
+/* Estilos de hover */
+.btn-section-content:hover {
+    background-color: #0056b3;
+    /* Color de fondo más oscuro al pasar el mouse */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Sombra para un efecto elevado */
+}
+
+/* Estilos de focus (opcional) */
+.btn-section-content:focus {
+    outline: none;
+    /* Elimina el contorno predeterminado */
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.5);
+    /* Sombra para resaltar el foco */
+}
+
+.btn-submit {
+    background-color: var(--light-secondary-bg);
+    color: white;
+    border: none;
+    box-shadow: 0 4px 6px rgba(255, 167, 0, 0.3);
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 10px;
+}
+
+.btn-submit:hover {
+    background-color: var(--light-text);
+    transform: translateY(-2px);
+}
+
+.btn-add {
+    background-color: var(--light-secondary-bg);
+    /* Color de fondo verde */
+    color: white;
+    /* Color del texto */
+    font-weight: bold;
+    /* Texto en negrita */
+    padding: 10px 20px;
+    /* Espaciado interior */
+    border-radius: 5px;
+    /* Bordes redondeados */
+    border: none;
+    /* Eliminar borde predeterminado */
+    cursor: pointer;
+    /* Cambio de cursor al pasar por encima */
+    transition: background-color 0.3s ease;
+    /* Transición suave al pasar el ratón */
+}
+
+.btn-add:hover {
+    background-color: var(--light-secondary-hover);
+    /* Color de fondo verde más oscuro al hacer hover */
+}
+
+.btn-add:focus {
+    outline: none;
+    /* Eliminar borde de enfoque */
+    box-shadow: 0 0 0 2px var(--light-secondary-bg);
+    /* Sombra alrededor al enfocar */
+}
+
+
+@media (max-width: 768px) {
+    .toolbar-section-content {
+        flex-direction: column;
+        /* Asegura que los elementos se apilen verticalmente */
+        padding: 10px;
+        /* Reduce el padding para pantallas pequeñas */
+    }
+}
+
+
+
+
+/* Personalización del DATATABLE */
+table.dataTable {
+    border: 1px solid #ddd;
+    /* Borde de la tabla */
+    border-radius: 5px;
+    /* Bordes redondeados */
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    /* Tipografía personalizada */
+}
+
+.table-responsive {
+    flex-grow: 1;
+    overflow: auto;
+}
+
+body.light table.dataTable th {
+    background-color: var(--light-primary-bg);
+    /* Fondo verde para los encabezados */
+    color: white;
+    /* Color blanco para el texto */
+    text-align: center;
+    /* Centrado del texto */
+}
+
+body.dark table.dataTable th {
+    background-color: var(--dark-primary-bg);
+    /* Fondo verde para los encabezados */
+    color: white;
+    /* Color blanco para el texto */
+    text-align: center;
+    /* Centrado del texto */
+}
+
+
+table.dataTable td {
+    text-align: center;
+    /* Centrado del texto en las celdas */
+}
+
+body.light table.dataTable tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+    /* Fondo gris claro para filas pares */
+}
+
+body.dark table.dataTable tbody tr:nth-child(even) {
+    background-color: var(--dark-skeleton-primary);
+    /* Fondo gris claro para filas pares */
+}
+
+body.light table.dataTable tbody tr:hover {
+    background-color: #ddd;
+    /* Fondo gris oscuro al pasar el mouse */
+}
+
+body.dark table.dataTable tbody tr:hover {
+    background-color: var(--dark-skeleton-primary);
+    /* Fondo gris oscuro al pasar el mouse */
+}
+
+/* Estilo para los botones de DataTable */
+.dt-buttons {
+    margin-bottom: 15px;
+    /* Espacio inferior para los botones */
+}
+
+.dt-buttons .btn {
+    background-color: #007bff;
+    /* Fondo azul para los botones */
+    color: white;
+    /* Color blanco para el texto */
+    padding: 10px 15px;
+    /* Padding alrededor del texto */
+    border: none;
+    border-radius: 5px;
+    /* Bordes redondeados en los botones */
+    margin-right: 5px;
+    /* Espacio entre los botones */
+    cursor: pointer;
+}
+
+.dt-buttons .btn:hover {
+    background-color: #0056b3;
+    /* Fondo azul oscuro cuando se pasa el mouse */
+}
